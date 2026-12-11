@@ -19,7 +19,6 @@ Receiver Design for Enhanced Underwater Acoustic Communication", J. Mar. Sci. En
 TL_OFDM_1a_Implementation_Improvement/
 ├── TL_OFDM_UWA_Kaggle.ipynb   notebook as run on Kaggle, with all outputs (logs, plots)
 ├── code/
-│   ├── README.md              this file
 │   ├── ofdm_tl/               Python package
 │   ├── run_all.py             runs every experiment
 │   └── make_figures.py        plots and summary tables from the result files
