@@ -71,6 +71,7 @@ The paper's network (stride 10) uses the mean of 3 seeds. The ablation (stride 1
 **Locally:**
 
 ```
+cd code
 pip install uwa-channels torch scikit-learn matplotlib scipy h5py
 # put the data in data/ as in the notebook's first cell:
 #   data/Watermark/input/channels/<CH>/mat/*.mat, data/red_1.mat, data/red_noise.mat
